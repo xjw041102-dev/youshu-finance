@@ -1,0 +1,9 @@
+.ys-host{background:transparent!important;border-color:transparent!important;box-shadow:none!important;isolation:isolate}
+.ys-frame{display:block;position:absolute!important;z-index:-1!important;pointer-events:none!important;margin:0!important;padding:0!important;border:0!important;line-height:0!important;min-width:0!important;max-width:none!important;max-height:none!important}
+.ys-frame .ys-fill{display:block!important;position:absolute!important;inset:0!important;width:100%!important;height:100%!important;margin:0!important;padding:0!important;border:0!important;pointer-events:none!important}
+.ys-frame>svg,.ys-frame svg{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;overflow:visible!important;max-width:none!important;max-height:none!important;pointer-events:none!important}
+
+#header select,#main select,#dialog select{appearance:none!important;-webkit-appearance:none!important;padding-right:30px!important;background-origin:border-box!important;background-clip:border-box!important}
+@media(forced-colors:active){select.ys-control{appearance:auto!important;-webkit-appearance:auto!important;background-image:none!important;border-color:ButtonText!important}}
+
+.card.ys-tall{border-radius:22px;box-shadow:0 2px 3px rgba(36,55,76,.025),0 7px 15px rgba(36,55,76,.035)}

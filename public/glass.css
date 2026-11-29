@@ -1,0 +1,7 @@
+#header.has-glass,#sidebar.has-glass{isolation:auto!important}
+#header.has-glass{z-index:9}
+#header.has-glass>.ys-frame,#sidebar.has-glass>.ys-frame{visibility:hidden!important}
+.glass-material{position:absolute!important;z-index:-1;pointer-events:none!important;margin:0!important;padding:0!important;border:0!important;box-sizing:border-box;line-height:0}
+.glass-material *{pointer-events:none!important}
+.glass-material{--glass-tint:.42;--glass-rim:.75;--glass-blur:3px;--glass-blur-fallback:10px;--glass-saturation:120%;--glass-shadow:0 2px 3px rgb(36 55 76 / .025),0 7px 15px rgb(36 55 76 / .035);--glass-radius-lg:26px;--glass-text-shadow:none}
+#sidebar>.glass-material{--glass-tint-rgb:232 231 226;--glass-tint:.65}
