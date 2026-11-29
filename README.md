@@ -48,7 +48,7 @@ npm run build
 npm start
 ```
 
-打开 **http://127.0.0.1:8840**。保持终端运行，按 Ctrl+C 停止服务。下一次使用只需 `npm start`。
+打开 [http://127.0.0.1:8840](http://127.0.0.1:8840)。保持终端运行，按 Ctrl+C 停止服务。下一次使用只需 `npm start`。
 
 这是在浏览器中使用的本机软件，不是双击 HTML，也不是已经签名的 macOS／Windows 安装包。
 
