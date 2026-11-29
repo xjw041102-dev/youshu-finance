@@ -1,0 +1,16 @@
+node_modules/
+.wrangler/
+.env
+.env.*
+!.env.example
+.dev.vars
+wrangler.jsonc
+data/
+backups/
+logs/
+*.sqlite*
+*.db*
+*.log
+.DS_Store
+coverage/
+public/vendor.js

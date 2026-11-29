@@ -1,0 +1,26 @@
+{
+  "name": "youshu-finance",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check:release": "node scripts/check-release.mjs",
+    "dev:cloud": "wrangler dev",
+    "deploy:cloud": "npm run build && wrangler deploy"
+  },
+  "dependencies": {
+    "read-excel-file": "^6.0.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "wrangler": "4.158.0"
+  },
+  "version": "0.1.0",
+  "description": "Local-first personal finance: budgets, accounts, transactions and investments",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}
